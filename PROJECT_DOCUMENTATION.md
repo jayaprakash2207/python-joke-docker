@@ -141,7 +141,7 @@ Current implementation handles non-200 HTTP status codes but does **not** handle
 - Requires internet access to reach the external joke API.
 - Output changes each run due to random API response.
 - No retry logic currently implemented.
-- No automated tests included in repository.
+- As of the current version, no automated tests are included in the repository.
 
 ---
 
