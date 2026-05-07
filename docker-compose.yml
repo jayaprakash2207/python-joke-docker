@@ -1,0 +1,5 @@
+services:
+  joke-script:
+    build: .
+    volumes:
+      - .:/app
